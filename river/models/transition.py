@@ -4,10 +4,7 @@ from django.db.models import CASCADE, PROTECT
 
 from river.models import State, Workflow, TransitionMeta
 
-try:
-    from django.contrib.contenttypes.fields import GenericForeignKey
-except ImportError:
-    from django.contrib.contenttypes import GenericForeignKey
+from django.contrib.contenttypes import GenericForeignKey
 
 from django.db import models
 from django.utils.translation import gettext_lazy as _
