@@ -6,7 +6,7 @@ from mptt.fields import TreeOneToOneField
 from river.models import TransitionApprovalMeta, Workflow
 from river.models.transition import Transition
 
-from django.contrib.contenttypes import GenericForeignKey
+from django.contrib.contenttypes.fields import GenericForeignKey
 
 from django.db import models
 from django.utils.translation import gettext_lazy as _
